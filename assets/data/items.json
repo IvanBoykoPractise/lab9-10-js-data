@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Проєкт: Веб-додаток",
+    "category": "web",
+    "description": "Створення інтерактивного інтерфейсу на JS.",
+    "image": "assets/img/media/project1.jpg",
+    "price": 500
+  },
+  {
+    "id": 2,
+    "title": "Дизайн системи",
+    "category": "design",
+    "description": "Розробка UI-кіта для мобільного додатка.",
+    "image": "assets/img/media/project2.jpg",
+    "price": 800
+  }
+]

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про мене - Мій Проєкт</title>
+    
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+    
+    <script src="../js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="controls">
+                <button class="theme-toggle" aria-label="Перемкнути тему">🌙</button>
+                <button class="burger-menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+
+            <nav>
+                <ul class="nav-menu"> 
+                    <li><a href="../index.html">Головна</a></li>
+                    <li><a href="about.html">Про мене</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h1>Про мене</h1>
+            <p>Я студент, який вивчає веб-технології та прагне створювати круті інтерфейси.</p>
+        </section>
+
+        <section class="card">
+            <h2>Мої навички та навчання</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">Технічні навички <span>+</span></button>
+                    <div class="accordion-content">
+                        <p>На даний момент я володію HTML5, CSS3 (Flexbox, Grid) та базовим JavaScript.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">Освіта <span>+</span></button>
+                    <div class="accordion-content">
+                        <p>Вивчаю розробку веб-застосунків, проходжу практичні роботи з верстки та програмування.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">Мої цілі <span>+</span></button>
+                    <div class="accordion-content">
+                        <p>Стати Fullstack розробником та створювати корисні веб-сервіси для людей.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Всі права захищені. Виконав студент Іван.</p>
+            <button id="back-to-top" title="Нагору">↑</button>
+        </div>
+    </footer>
+</body>
+</html>

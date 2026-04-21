@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти - Мій Проєкт</title>
+    
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/responsive.css">
+    
+    <script src="../js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="controls">
+                <button class="theme-toggle" aria-label="Перемкнути тему">🌙</button>
+                <button class="burger-menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+
+            <nav>
+                <ul class="nav-menu"> 
+                    <li><a href="../index.html">Головна</a></li>
+                    <li><a href="about.html">Про мене</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h1>Зв'яжіться зі мною</h1>
+            <p>Заповніть форму нижче, щоб надіслати мені повідомлення. Ваша чернетка зберігається автоматично!</p>
+        </section>
+
+        <section class="card">
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="username">Ваше ім'я:</label>
+                    <input type="text" id="username" name="username" placeholder="Введіть ім'я" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Повідомлення:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Ваше повідомлення..."></textarea>
+                    <small id="char-counter">Символів: 0</small>
+                </div>
+
+                <button type="submit" class="btn-submit">Надіслати</button>
+            </form>
+
+            <div id="form-result" hidden></div>
+        </section>
+
+        <section class="card">
+            <h2>Інші контакти</h2>
+            <ul>
+                <li>Telegram: @my_nick</li>
+                <li>GitHub: <a href="#">посилання</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Всі права захищені. Виконав студент Іван.</p>
+            <button id="back-to-top" title="Нагору">↑</button>
+        </div>
+    </footer>
+</body>
+</html>

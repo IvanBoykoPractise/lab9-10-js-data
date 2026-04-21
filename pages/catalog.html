@@ -1,0 +1,24 @@
+<div class="catalog-controls">
+    <input type="text" id="searchInput" placeholder="Введіть назву...">
+    
+    <select id="categoryFilter">
+        <option value="all">Всі категорії</option>
+        <option value="web">Web</option>
+        <option value="design">Design</option>
+    </select>
+
+    <select id="sortSelect">
+        <option value="default">Сортування</option>
+        <option value="price-asc">Найдешевші</option>
+        <option value="price-desc">Найдорожчі</option>
+        <option value="title-az">А-Я (за назвою)</option>
+    </select>
+</div>
+
+<div id="loader" style="display:none;">Завантаження...</div>
+<div id="catalog-grid" class="grid"></div>
+<div id="empty-msg" style="display:none; text-align:center;">Нічого не знайдено 😕</div>
+
+<button id="loadMoreBtn" style="display:none; margin: 20px auto;">Показати ще</button>
+
+<script src="../js/catalog.js"></script>

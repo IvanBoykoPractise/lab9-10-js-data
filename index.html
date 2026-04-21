@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Головна сторінка - Мій Проєкт</title>
+    
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+    
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <div class="controls">
+                <button class="theme-toggle" aria-label="Перемкнути тему">🌙</button>
+                
+                <button class="burger-menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <nav>
+                <ul class="nav-menu"> 
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="pages/about.html">Про мене</a></li>
+                    <li><a href="pages/contact.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h1>Ласкаво просимо до мого проєкту!</h1>
+            <p>Це демонстрація навичок верстки з використанням сучасного CSS та Flexbox.</p>
+            
+            <figure>
+                <img src="https://via.placeholder.com/600x300" alt="Приклад зображення">
+                <figcaption>Мій перший стилізований блок із зображенням</figcaption>
+            </figure>
+        </section>
+
+        <section class="card">
+            <h2>Мої досягнення</h2>
+            
+            <div class="filter-box">
+                <input type="text" id="search-input" placeholder="Пошук по предметах...">
+            </div>
+
+            <table>
+                <caption>Статистика виконання робіт</caption>
+                <thead>
+                    <tr>
+                        <th>Предмет</th>
+                        <th>Робота</th>
+                        <th>Статус</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="project-card">
+                        <td>Веб-технології</td>
+                        <td>Практична №1</td>
+                        <td>Виконано</td>
+                    </tr>
+                    <tr class="project-card">
+                        <td>Веб-технології</td>
+                        <td>Практична №2</td>
+                        <td>У процесі</td>
+                    </tr>
+                    <tr class="project-card">
+                        <td>Дизайн</td>
+                        <td>Лекція №1</td>
+                        <td>Виконано</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <button class="open-modal btn">Дізнатися більше</button>
+        </section>
+    </main>
+
+    <div id="modal" class="modal-overlay" hidden>
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <h3>Деталі проєкту</h3>
+            <p>Цей сайт було розроблено в рамках вивчення курсу "Веб-технології". Він використовує HTML5, CSS3 та чистий JavaScript.</p>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> Всі права захищені. Виконав студент Іван.</p>
+            <button id="back-to-top" title="Нагору">↑</button>
+        </div>
+    </footer>
+</body>
+</html>
